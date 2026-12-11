@@ -1,0 +1,6 @@
+{
+  "name": "ADI — Creative Portfolio",
+  "description": "Personal creative portfolio of ADI — Graphic Designer, AI Prompt Engineer, and Junior Video Editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

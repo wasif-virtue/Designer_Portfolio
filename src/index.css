@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --sky-canvas: #ffffff;
+    --sky-tint: #f0f9ff;
+    --sky-wash: #e0f2fe;
+    --sky-border: #bae6fd;
+    --sky-accent: #0ea5e9;
+    --sky-accent-deep: #0284c7;
+    --ink-primary: #0f172a;
+    --ink-muted: #475569;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--sky-canvas);
+    color: var(--ink-primary);
+  }
+
+  body {
+    background-color: var(--sky-canvas);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  ::selection {
+    background-color: rgba(14, 165, 233, 0.16);
+    color: #0369a1;
+  }
+}
+
+/* Crisp Sky-Blue Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #bae6fd;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0ea5e9;
+}
+
+/* Cel-Shaded Manga Studio Frame Utility */
+.cel-frame {
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  box-shadow: 4px 4px 0px #e0f2fe;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cel-frame:hover {
+  border-color: #38bdf8;
+  box-shadow: 6px 6px 0px #bae6fd;
+}
+
+.cel-frame-sky {
+  background: #f0f9ff;
+  border: 1.5px solid #bae6fd;
+  box-shadow: 4px 4px 0px #e0f2fe;
+}
+
+/* Custom Cursor Rules (Desktop Fine Pointer Only) */
+@media (pointer: fine) {
+  body.custom-cursor-active,
+  body.custom-cursor-active a,
+  body.custom-cursor-active button,
+  body.custom-cursor-active [role="button"],
+  body.custom-cursor-active [data-cursor="view"] {
+    cursor: none;
+  }
+
+  body.custom-cursor-active input,
+  body.custom-cursor-active textarea,
+  body.custom-cursor-active select {
+    cursor: text;
+  }
+}
+
+/* Gentle Manga Studio Cloud Drift */
+@keyframes cloudFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(14px, -8px, 0);
+  }
+}
+
+@keyframes cloudFloatReverse {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-12px, 6px, 0);
+  }
+}
+
+.animate-cloud-slow {
+  animation: cloudFloat 11s ease-in-out infinite;
+}
+
+.animate-cloud-reverse {
+  animation: cloudFloatReverse 14s ease-in-out infinite;
+}
+
+/* Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-cloud-slow,
+  .animate-cloud-reverse {
+    animation: none;
+  }
+  .cel-frame,
+  .cel-frame:hover {
+    transition: none;
+    transform: none;
+  }
+}
