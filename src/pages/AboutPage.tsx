@@ -8,6 +8,7 @@ import {
   TOOL_GROUPS,
   adiCharacterImg,
 } from '../data/portfolioData';
+import adiImage from '../assets/images/ADI.jpeg'
 import { PageTransition } from '../components/PageTransition';
 import { FadeInUp, StaggerContainer } from '../components/MotionWrapper';
 
@@ -37,7 +38,7 @@ export const AboutPage: React.FC = () => {
     <PageTransition>
       <div className="bg-white text-slate-900 min-h-screen pb-16">
         {/* Clean Sky-Blue + White Page Header */}
-        <section className="bg-gradient-to-b from-sky-50/90 to-white py-12 sm:py-16 border-b border-sky-100">
+        <section className="bg-linear-to-b from-sky-50/90 to-white py-12 sm:py-16 border-b border-sky-100">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
             <div className="max-w-3xl space-y-3">
               <div className="text-xs font-semibold text-sky-600">About ADI</div>
@@ -56,10 +57,10 @@ export const AboutPage: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-4 flex justify-center">
               <div className="cel-frame rounded-2xl p-2.5 w-full max-w-xs sm:max-w-sm">
-                <div className="aspect-[3/4] rounded-xl overflow-hidden bg-sky-50 border border-sky-100">
+                <div className="aspect-3/4 rounded-xl overflow-hidden bg-sky-50 border border-sky-100">
                   {!imgFailed ? (
                     <img
-                      src={adiCharacterImg}
+                      src={adiImage}
                       alt="Original anime-inspired character illustration for ADI"
                       referrerPolicy="no-referrer"
                       onError={() => setImgFailed(true)}

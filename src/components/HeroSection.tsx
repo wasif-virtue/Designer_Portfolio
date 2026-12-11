@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, Palette, Sparkles, Video, ArrowDown } from 'lucide-react';
 import { motion, useReducedMotion } from 'motion/react';
 import { PERSONAL_INFO, CORE_DISCIPLINES, adiCharacterImg } from '../data/portfolioData';
+import adiImage from '../assets/images/ADI.jpeg'
+
 import { TiltCard } from './TiltCard';
 
 interface HeroSectionProps {
@@ -44,8 +46,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onScrollToWork }) => {
     <section className="relative pt-10 sm:pt-14 lg:pt-16 pb-12 sm:pb-16 bg-white text-slate-900 overflow-hidden border-b border-sky-100">
       {/* Subtle Sky-Blue Atmospheric Wash & Drifting Anime Clouds */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        <div className="absolute -top-24 right-0 w-[520px] h-[520px] rounded-full bg-gradient-to-bl from-sky-100/80 via-sky-50/50 to-transparent blur-3xl" />
-        <div className="absolute bottom-0 -left-24 w-[420px] h-[420px] rounded-full bg-gradient-to-tr from-sky-100/60 via-sky-50/40 to-transparent blur-3xl" />
+        <div className="absolute -top-24 right-0 w-130 h-130 rounded-full bg-linear-to-bl from-sky-100/80 via-sky-50/50 to-transparent blur-3xl" />
+        <div className="absolute bottom-0 -left-24 w-105 h-105 rounded-full bg-linear-to-tr from-sky-100/60 via-sky-50/40 to-transparent blur-3xl" />
 
         {/* Cel-Shaded Studio Cloud Silhouette 1 */}
         <svg
@@ -89,7 +91,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onScrollToWork }) => {
 
               {/* Balanced Headline */}
               <h1 className="font-display text-3xl sm:text-4xl lg:text-[3.1rem] font-extrabold tracking-tight text-slate-900 leading-[1.1] text-balance max-w-2xl">
-                Hi, I’m <span className="text-sky-500">ADI</span>.{' '}
+                Hi, I’m <span className="text-sky-500">ADEEL</span>.{' '}
                 {PERSONAL_INFO.heroHeadline}
               </h1>
 
@@ -129,7 +131,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onScrollToWork }) => {
                 to="/about"
                 className="px-5 py-3 rounded-xl bg-white hover:bg-sky-50 text-slate-800 hover:text-sky-700 text-sm font-semibold border border-slate-200 hover:border-sky-300 transition-colors flex items-center gap-1.5"
               >
-                <span>About ADI</span>
+                <span>About Me</span>
                 <ArrowUpRight className="w-4 h-4 text-sky-500" />
               </Link>
             </motion.div>
@@ -180,7 +182,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onScrollToWork }) => {
               className="w-full max-w-sm relative"
             >
               {/* Soft Sky-Blue Halo */}
-              <div className="absolute -inset-3 rounded-3xl bg-gradient-to-tr from-sky-200/50 via-sky-100/30 to-transparent blur-2xl pointer-events-none" />
+              <div className="absolute -inset-3 rounded-3xl bg-linear-to-tr from-sky-200/50 via-sky-100/30 to-transparent blur-2xl pointer-events-none" />
 
               <TiltCard maxTilt={4} liftPx={-3} className="relative z-10">
                 <div className="cel-frame rounded-2xl p-3 bg-white relative">
@@ -188,17 +190,17 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onScrollToWork }) => {
                   <span className="absolute -top-1.5 -left-1.5 w-3.5 h-3.5 border-t-2 border-l-2 border-sky-500 rounded-tl-sm pointer-events-none" />
                   <span className="absolute -bottom-1.5 -right-1.5 w-3.5 h-3.5 border-b-2 border-r-2 border-sky-500 rounded-br-sm pointer-events-none" />
 
-                  <div className="relative aspect-[3/4] rounded-xl overflow-hidden bg-sky-50 border border-sky-100">
+                  <div className="relative aspect-3/4 rounded-xl overflow-hidden bg-sky-50 border border-sky-100">
                     {!imgFailed ? (
                       <img
-                        src={adiCharacterImg}
+                        src={adiImage}
                         alt="Original cel-shaded anime character illustration representing ADI"
                         referrerPolicy="no-referrer"
                         onError={() => setImgFailed(true)}
                         className="w-full h-full object-cover object-top"
                       />
                     ) : (
-                      <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-sky-50 to-white">
+                      <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-linear-to-b from-sky-50 to-white">
                         <div className="w-16 h-16 rounded-2xl bg-sky-500 text-white font-display font-extrabold text-2xl flex items-center justify-center shadow-[4px_4px_0px_#bae6fd] mb-3">
                           ADI
                         </div>
@@ -209,7 +211,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onScrollToWork }) => {
                     )}
 
                     {/* Measured Bottom Gradient Scrim + Studio Identity */}
-                    <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-slate-900/75 via-slate-900/30 to-transparent pointer-events-none" />
+                    <div className="absolute inset-x-0 bottom-0 h-24 bg-linear-to-t from-slate-900/75 via-slate-900/30 to-transparent pointer-events-none" />
                     <div className="absolute bottom-3 left-3 right-3 px-3.5 py-2.5 rounded-xl bg-white/95 backdrop-blur-sm border border-sky-100 flex items-center justify-between">
                       <div>
                         <div className="font-display text-sm font-bold text-slate-900 leading-tight">

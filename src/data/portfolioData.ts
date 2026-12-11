@@ -6,20 +6,18 @@ import {
   AIPromptWorkflow,
 } from '../types';
 
-import adiCharacterImg from '../assets/images/adi_anime_character_1794749793649.jpg';
 import graphicBrandingImg from '../assets/images/graphic_branding_1786633955225.jpg';
 import neonpulseCarouselImg from '../assets/images/neonpulse_carousel_cover_1786708843146.jpg';
 import aiPromptArtImg from '../assets/images/ai_prompt_art_1786633969994.jpg';
 import videoEditingImg from '../assets/images/video_editing_thumb_1786633985206.jpg';
 
-export { adiCharacterImg };
 
 export const PERSONAL_INFO = {
   brand: 'ADI',
   tagline: 'Graphic Design, AI Prompting & Motion Craft',
   heroHeadline: 'Shaping clear visuals, structured AI prompts, and expressive motion.',
   bioShort:
-    'I am ADI — a Graphic Designer first, specialized in AI Prompt Engineering, and growing as a Junior Video Editor. I focus on clean visual storytelling, thoughtful composition, and purposeful creative work.',
+    'I am Adeel Jafar — a Graphic Designer first, specialized in AI Prompt Engineering, and growing as a Junior Video Editor. I focus on clean visual storytelling, thoughtful composition, and purposeful creative work.',
   aboutIntro:
     'My primary craft is Graphic Design — building bold social visuals, clean brand graphics, and expressive layouts that communicate at a glance.',
   aboutSecondary:
@@ -46,7 +44,7 @@ export const CORE_DISCIPLINES: CoreDiscipline[] = [
     id: 'ai',
     number: '02',
     roleLabel: 'Specialization',
-    title: 'AI Prompt Engineer',
+    title: 'AI Prompt Engineering',
     route: '/ai-prompt-engineering',
     description:
       'Structured prompt architecture and iterative direction to guide generative AI models toward cohesive art styles, concepts, and digital visuals.',

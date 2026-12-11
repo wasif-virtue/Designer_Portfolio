@@ -59,7 +59,7 @@ export default function App() {
         <CustomCursor />
         <ScrollToTop />
         <Navbar />
-        <main className="flex-grow">
+        <main className="grow">
           <AnimatedRoutes />
         </main>
         <Footer />

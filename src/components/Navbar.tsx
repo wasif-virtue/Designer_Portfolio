@@ -71,7 +71,7 @@ export const Navbar: React.FC = () => {
               A
             </span>
             <span className="font-display text-lg font-extrabold tracking-tight text-slate-900 group-hover:text-sky-600 transition-colors">
-              ADI
+              ADI GFX
             </span>
           </Link>
 
@@ -91,7 +91,7 @@ export const Navbar: React.FC = () => {
                   {isActive && (
                     <motion.span
                       layoutId="adiActiveNav"
-                      className="absolute bottom-0 left-0 right-0 h-[2px] bg-sky-500 rounded-full"
+                      className="absolute bottom-0 left-0 right-0 h-0.5 bg-sky-500 rounded-full"
                       transition={{ type: 'spring', stiffness: 420, damping: 34 }}
                     />
                   )}
@@ -113,7 +113,7 @@ export const Navbar: React.FC = () => {
                   {isActive && (
                     <motion.span
                       layoutId="adiActiveNav"
-                      className="absolute bottom-0 left-0 right-0 h-[2px] bg-sky-500 rounded-full"
+                      className="absolute bottom-0 left-0 right-0 h-0.5 bg-sky-500 rounded-full"
                       transition={{ type: 'spring', stiffness: 420, damping: 34 }}
                     />
                   )}
@@ -147,7 +147,7 @@ export const Navbar: React.FC = () => {
                 {isPortfolioActive && (
                   <motion.span
                     layoutId="adiActiveNav"
-                    className="absolute bottom-0 left-0 right-0 h-[2px] bg-sky-500 rounded-full"
+                    className="absolute bottom-0 left-0 right-0 h-0.5 bg-sky-500 rounded-full"
                     transition={{ type: 'spring', stiffness: 420, damping: 34 }}
                   />
                 )}
@@ -211,7 +211,7 @@ export const Navbar: React.FC = () => {
                   {isActive && (
                     <motion.span
                       layoutId="adiActiveNav"
-                      className="absolute bottom-0 left-0 right-0 h-[2px] bg-sky-500 rounded-full"
+                      className="absolute bottom-0 left-0 right-0 h-0.5 bg-sky-500 rounded-full"
                       transition={{ type: 'spring', stiffness: 420, damping: 34 }}
                     />
                   )}
@@ -235,7 +235,7 @@ export const Navbar: React.FC = () => {
           <button
             type="button"
             onClick={() => setMobileMenuOpen((prev) => !prev)}
-            className="md:hidden min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl text-slate-700 hover:text-sky-600 hover:bg-sky-50 transition-colors"
+            className="md:hidden min-w-11 min-h-11 flex items-center justify-center rounded-xl text-slate-700 hover:text-sky-600 hover:bg-sky-50 transition-colors"
             aria-label="Toggle navigation menu"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -264,7 +264,7 @@ export const Navbar: React.FC = () => {
                     key={item.path}
                     to={item.path}
                     onClick={() => setMobileMenuOpen(false)}
-                    className={`flex items-center min-h-[44px] px-3.5 rounded-xl text-sm font-medium transition-colors ${
+                    className={`flex items-center min-h-11 px-3.5 rounded-xl text-sm font-medium transition-colors ${
                       location.pathname === item.path
                         ? 'bg-sky-50 text-sky-700 font-semibold'
                         : 'text-slate-700 hover:bg-sky-50/60'
@@ -287,7 +287,7 @@ export const Navbar: React.FC = () => {
                       key={route.path}
                       to={route.path}
                       onClick={() => setMobileMenuOpen(false)}
-                      className={`flex items-center gap-3 min-h-[44px] px-3.5 rounded-xl text-sm font-medium transition-colors ${
+                      className={`flex items-center gap-3 min-h-11 px-3.5 rounded-xl text-sm font-medium transition-colors ${
                         active
                           ? 'bg-sky-50 text-sky-700 font-semibold'
                           : 'text-slate-700 hover:bg-sky-50/60'
@@ -304,7 +304,7 @@ export const Navbar: React.FC = () => {
                 <Link
                   to="/contact"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="w-full min-h-[44px] rounded-xl bg-sky-500 hover:bg-sky-600 text-white text-sm font-semibold flex items-center justify-center gap-2 transition-colors"
+                  className="w-full min-h-11 rounded-xl bg-sky-500 hover:bg-sky-600 text-white text-sm font-semibold flex items-center justify-center gap-2 transition-colors"
                 >
                   <span>Start a Project</span>
                   <ArrowUpRight className="w-4 h-4" />

@@ -52,7 +52,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onSelect }) =
       >
         <div>
           {/* Large Visual Preview or Honest Placeholder Frame */}
-          <div className="aspect-[16/10] relative overflow-hidden bg-sky-50 border-b border-sky-100">
+          <div className="aspect-16/10 relative overflow-hidden bg-sky-50 border-b border-sky-100">
             {showImage ? (
               <img
                 src={project.imageUrl}
@@ -62,7 +62,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onSelect }) =
                 className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
               />
             ) : (
-              <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-sky-50 via-white to-sky-100/60 relative">
+              <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-linear-to-br from-sky-50 via-white to-sky-100/60 relative">
                 {/* Subtle Storyboard Crosshair Lines */}
                 <span className="absolute top-3 left-3 w-3 h-3 border-t border-l border-sky-300" />
                 <span className="absolute top-3 right-3 w-3 h-3 border-t border-r border-sky-300" />
@@ -79,7 +79,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onSelect }) =
                 <div className="text-xs font-semibold text-sky-700">
                   {project.placeholderLabel || 'Showcase Placeholder'}
                 </div>
-                <div className="text-[11px] text-slate-500 mt-0.5 max-w-[220px]">
+                <div className="text-[11px] text-slate-500 mt-0.5 max-w-55">
                   Space reserved for upcoming original work
                 </div>
               </div>
