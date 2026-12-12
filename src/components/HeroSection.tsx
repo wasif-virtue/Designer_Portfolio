@@ -2,8 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, Palette, Sparkles, Video, ArrowDown } from 'lucide-react';
 import { motion, useReducedMotion } from 'motion/react';
-import { PERSONAL_INFO, CORE_DISCIPLINES, adiCharacterImg } from '../data/portfolioData';
-import adiImage from '../assets/images/ADI.jpeg'
+import { PERSONAL_INFO, CORE_DISCIPLINES} from '../data/portfolioData';
+import adiImage from '../assets/images/ADI.png'
 
 import { TiltCard } from './TiltCard';
 
