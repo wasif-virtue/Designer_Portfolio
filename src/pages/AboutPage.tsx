@@ -5,10 +5,9 @@ import {
   PERSONAL_INFO,
   CORE_DISCIPLINES,
   CREATIVE_STRENGTHS,
-  TOOL_GROUPS,
-  adiCharacterImg,
+  TOOL_GROUPS
 } from '../data/portfolioData';
-import adiImage from '../assets/images/ADI.jpeg'
+import adiImage from '../assets/images/ADI.png'
 import { PageTransition } from '../components/PageTransition';
 import { FadeInUp, StaggerContainer } from '../components/MotionWrapper';
 
